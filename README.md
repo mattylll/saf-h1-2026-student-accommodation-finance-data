@@ -69,6 +69,8 @@ The [development loan net-proceeds note](https://hackmd.io/@qqppbi21S2-pW8pRex5Z
 
 The [staged drawdown interest calculator](https://gitlab.com/commercialmortgagesbroker/saf-staged-drawdown-interest-calculator) models simple cash-serviced interest as principal rises in equal monthly stages, with a separate cash fee and extra months at full draw. The downloadable browser tool includes a monthly CSV and a portable independent calculation check. Its assumptions are invented; it does not estimate net proceeds, model interest roll-up or add observed lending evidence.
 
+The [break-even occupancy budget](https://studentaccommodationfinance.mataroa.blog/blog/student-accommodation-break-even-occupancy/) calculates rent collection needed to cover specified operating costs and annual loan payments. It separates this from physical occupancy and shows an illustrative cover margin and cost stresses. All figures are hypothetical; an annual surplus does not establish monthly liquidity or lender approval.
+
 ## Rights
 
 The original publication reserves copyright. Third-party source material remains subject to its original publishers' terms. This reader guide grants no new licence over the source files. All rights reserved. No open reuse licence is granted over the original source package; contact the publisher for permission where required. Third-party rights and applicable statutory rights remain unaffected.
