@@ -73,6 +73,8 @@ The [break-even occupancy budget](https://studentaccommodationfinance.mataroa.bl
 
 The [monthly rent cash-flow budget](https://paper.wf/studentaccommodationfinance/student-accommodation-monthly-cash-flow-rent-instalments-and-loan-payments) follows three rent instalments against monthly operating bills and loan payments. Its dated scenarios calculate the opening cash needed when the first receipt arrives late, even though annual cash surplus is unchanged. It uses a separate hypothetical budget from the occupancy guide and includes a warning about shortfalls within a month.
 
+The [refinance limits comparison](https://datastudio.google.com/reporting/4d6c1e6b-01fa-43df-9fe8-c4abd506d8ef/page/4V3EG) compares the lower of a loan-to-value cap and an annual interest-cover cap across 60 hypothetical combinations of NOI, valuation yield and interest rate. Its native table identifies the binding limit and the gap against a £3m repayment, with a separate public source Sheet containing the formulas. These are invented, interest-only teaching scenarios, not observed lender terms, available borrowing or new transaction evidence.
+
 ## Rights
 
 The original publication reserves copyright. Third-party source material remains subject to its original publishers' terms. This reader guide grants no new licence over the source files. All rights reserved. No open reuse licence is granted over the original source package; contact the publisher for permission where required. Third-party rights and applicable statutory rights remain unaffected.
