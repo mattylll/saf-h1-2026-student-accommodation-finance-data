@@ -75,6 +75,8 @@ The [monthly rent cash-flow budget](https://paper.wf/studentaccommodationfinance
 
 The [refinance limits comparison](https://datastudio.google.com/reporting/4d6c1e6b-01fa-43df-9fe8-c4abd506d8ef/page/4V3EG) compares the lower of a loan-to-value cap and an annual interest-cover cap across 60 hypothetical combinations of NOI, valuation yield and interest rate. Its native table identifies the binding limit and the gap against a £3m repayment, with a separate public source Sheet containing the formulas. These are invented, interest-only teaching scenarios, not observed lender terms, available borrowing or new transaction evidence.
 
+The [effective rent and NOI calculator](https://saf-effective-rent-noi-calculator.mattlenzie.chatgpt.site/) follows headline student rent through empty beds, rent-free concessions, unpaid rent and declared operating costs. It shows collected rent, effective rent per available bed-week and annual model NOI, with separate one-input stresses, a CSV download and a portable independent calculation check. All starting figures are hypothetical; the annual budget excludes debt payments and does not establish lender covenant income, property value or monthly liquidity.
+
 ## Rights
 
 The original publication reserves copyright. Third-party source material remains subject to its original publishers' terms. This reader guide grants no new licence over the source files. All rights reserved. No open reuse licence is granted over the original source package; contact the publisher for permission where required. Third-party rights and applicable statutory rights remain unaffected.
