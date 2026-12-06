@@ -71,6 +71,8 @@ The [staged drawdown interest calculator](https://gitlab.com/commercialmortgages
 
 The [break-even occupancy budget](https://studentaccommodationfinance.mataroa.blog/blog/student-accommodation-break-even-occupancy/) calculates rent collection needed to cover specified operating costs and annual loan payments. It separates this from physical occupancy and shows an illustrative cover margin and cost stresses. All figures are hypothetical; an annual surplus does not establish monthly liquidity or lender approval.
 
+The [monthly rent cash-flow budget](https://paper.wf/studentaccommodationfinance/student-accommodation-monthly-cash-flow-rent-instalments-and-loan-payments) follows three rent instalments against monthly operating bills and loan payments. Its dated scenarios calculate the opening cash needed when the first receipt arrives late, even though annual cash surplus is unchanged. It uses a separate hypothetical budget from the occupancy guide and includes a warning about shortfalls within a month.
+
 ## Rights
 
 The original publication reserves copyright. Third-party source material remains subject to its original publishers' terms. This reader guide grants no new licence over the source files. All rights reserved. No open reuse licence is granted over the original source package; contact the publisher for permission where required. Third-party rights and applicable statutory rights remain unaffected.
