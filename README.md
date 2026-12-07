@@ -77,6 +77,8 @@ The [refinance limits comparison](https://datastudio.google.com/reporting/4d6c1e
 
 The [effective rent and NOI calculator](https://saf-effective-rent-noi-calculator.mattlenzie.chatgpt.site/) follows headline student rent through empty beds, rent-free concessions, unpaid rent and declared operating costs. It shows collected rent, effective rent per available bed-week and annual model NOI, with separate one-input stresses, a CSV download and a portable independent calculation check. All starting figures are hypothetical; the annual budget excludes debt payments and does not establish lender covenant income, property value or monthly liquidity.
 
+Use the [refinance summary template](https://docs.google.com/document/d/e/2PACX-1vTzZq5PQ_Y0itzwZnoIaY-8hDUzZrve7ZnjENOZQCEGnoMOvRJBOrf3lJOVtXZHKS6hDLYk7d2bKSut/pub) to organise a property and borrowing request, distinguish contracted rent from collected cash, and record the income basis, existing debt, supporting documents and open questions. The public three-page master contains blank prompts; its Google Docs link lets a signed-in reader make a private working copy. It is a preparation aid for an initial discussion, not an application approval or additional transaction evidence.
+
 ## Rights
 
 The original publication reserves copyright. Third-party source material remains subject to its original publishers' terms. This reader guide grants no new licence over the source files. All rights reserved. No open reuse licence is granted over the original source package; contact the publisher for permission where required. Third-party rights and applicable statutory rights remain unaffected.
