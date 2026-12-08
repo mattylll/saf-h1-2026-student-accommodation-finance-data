@@ -61,6 +61,8 @@ Use the [H1 research navigation guide](https://sites.google.com/view/saf-h1-2026
 
 Use the [Colab median aggregation notebook](https://colab.research.google.com/github/mattylll/saf-h1-2026-student-accommodation-finance-data/blob/main/notebooks/median-aggregation.ipynb) to see why count-weighting town medians cannot recover a pooled median. It preserves the real town summaries and separates two unitless teaching examples from the source records. The [notebook source](notebooks/median-aggregation.ipynb) includes tested, saved outputs.
 
+The [student HMO comparable-sales guide](https://buttondown.com/studentaccommodationfinance/archive/buying-a-student-hmo-which-sold-prices-should-you/) compares all-residential and terraced medians and sample counts across the eight postal towns, then gives a six-item checklist for selecting property-level comparables. These are the same frozen general residential aggregates, not identified HMO transactions or a property valuation.
+
 The [H1 student accommodation refinancing analysis](https://studentaccommodationfinance.wordpress.com/) explains the investment slowdown, selected financing activity and the effect of lower income and valuation on refinancing proceeds, with a worked repayment-gap example.
 
 The [refurbishment income briefing](https://sway.cloud.microsoft/IgQ9XuyE9HgbyQCq) works backwards from the intended refinance to the annual net operating income needed to repay existing debt and further borrowing for works. Its scenarios are illustrative extensions of the report, not observed lending terms.
